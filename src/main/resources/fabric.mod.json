@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "palmglow",
+  "version": "${version}",
+  "name": "Palm Glow",
+  "description": "Custom block outline, item glow, palm trees on items and fading footprints, all with a colour menu. Open with \\ (rebindable in Controls).",
+  "authors": ["you"],
+  "license": "MIT",
+  "icon": "assets/palmglow/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.palmglow.PalmGlowClient"] },
+  "mixins": ["palmglow.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
